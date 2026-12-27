@@ -1,0 +1,60 @@
+{
+  "name": "macneo-debug",
+  "displayName": "MacNeo: Neo Geo debugger",
+  "description": "Debug Neo Geo programs on MacNeo: breakpoints in your source, stepping forwards and backwards, registers, memory, disassembly and watchpoints.",
+  "version": "0.1.0",
+  "publisher": "AcornPlayground",
+  "license": "GPL-3.0-or-later",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Debuggers"],
+  "keywords": ["neo geo", "aes", "mvs", "68000", "z80", "emulator"],
+  "main": "./extension.js",
+  "activationEvents": ["onDebugResolve:macneo", "onDebugDynamicConfigurations:macneo"],
+  "contributes": {
+    "configuration": {
+      "title": "MacNeo",
+      "properties": {
+        "macneo.server": {
+          "type": "string",
+          "default": "",
+          "description": "Where macneo-mcp is. Leave it empty to use the one in MacNeo, wherever the app is."
+        }
+      }
+    },
+    "breakpoints": [{ "language": "asm" }, { "language": "m68k" }, { "language": "68k" }, { "language": "68000" }, { "language": "motorola-68k" }, { "language": "c" }],
+    "debuggers": [
+      {
+        "type": "macneo",
+        "label": "MacNeo (Neo Geo)",
+        "configurationAttributes": {
+          "launch": {
+            "required": ["program"],
+            "properties": {
+              "program": { "type": "string", "description": "What to run: 68000 source for MacNeo's own assembler, or a game: a .neo file, or a ZIP of its ROMs." },
+              "symbols": { "type": "string", "description": "For a game that's built: an ELF file, a listing (with your source lines), or a .sym or .map file." },
+              "machine": { "type": "string", "enum": ["home", "arcade"], "description": "The home machine (AES) or an arcade's (MVS): otherwise, whichever MacNeo's Settings say." },
+              "region": { "type": "string", "enum": ["auto", "america", "europe", "japan"], "description": "Where the machine was sold: otherwise, wherever MacNeo's Settings say." },
+              "bios": { "type": "string", "description": "A BIOS file to have in it, rather than MacNeo's own." },
+              "stopOnEntry": { "type": "boolean", "default": false, "description": "Stop at the program's first instruction." },
+              "window": { "type": "boolean", "default": true, "description": "Run in the MacNeo window. Otherwise in a hidden console." }
+            }
+          },
+          "attach": {
+            "properties": {
+              "symbols": { "type": "string", "description": "An ELF, listing, .sym or .map file to take names and lines from." },
+              "stopOnEntry": { "type": "boolean", "default": false, "description": "Stop as soon as it's attached." }
+            }
+          }
+        },
+        "initialConfigurations": [
+          { "type": "macneo", "request": "launch", "name": "Run on MacNeo", "program": "${workspaceFolder}/main.asm" }
+        ],
+        "configurationSnippets": [
+          { "label": "MacNeo: Run 68000 source", "body": { "type": "macneo", "request": "launch", "name": "Run on MacNeo", "program": "^\"\\${workspaceFolder}/${1:main.asm}\"" } },
+          { "label": "MacNeo: Run a .neo file, with symbols", "body": { "type": "macneo", "request": "launch", "name": "Run the game on MacNeo", "program": "^\"\\${workspaceFolder}/${1:build/game.neo}\"", "symbols": "^\"\\${workspaceFolder}/${2:build/game.lst}\"" } },
+          { "label": "MacNeo: Attach to the console in the window", "body": { "type": "macneo", "request": "attach", "name": "Attach to MacNeo" } }
+        ]
+      }
+    ]
+  }
+}

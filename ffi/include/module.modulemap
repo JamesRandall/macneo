@@ -1,0 +1,5 @@
+module CNeo {
+    header "neo.h"
+    link "neo"
+    export *
+}

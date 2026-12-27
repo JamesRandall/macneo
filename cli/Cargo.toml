@@ -1,0 +1,14 @@
+[package]
+name = "macneo-cli"
+description = "A Neo Geo without a window"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "macneo-cli"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"
+neo-core = { path = "../core" }

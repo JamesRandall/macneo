@@ -1,0 +1,149 @@
+001|nam1975|NAM-1975|SNK|1990
+002|bstars|Baseball Stars Professional|SNK|1990
+003|tpgolf|Top Player’s Golf|SNK|1990
+004|mahretsu|Mahjong Kyo Retsuden|SNK|1990
+005|maglord|Magician Lord|Alpha Denshi|1990
+006|ridhero|Riding Hero|SNK|1990
+007|alpham2|Alpha Mission II|SNK|1991
+008|jockeygp|Jockey Grand Prix|Sun Amusement / BrezzaSoft|2001
+009|ncombat|Ninja Combat|Alpha Denshi|1990
+010|cyberlip|Cyber-Lip|SNK|1990
+011|superspy|The Super Spy|SNK|1990
+014|mutnat|Mutation Nation|SNK|1992
+016|kotm|King of the Monsters|SNK|1991
+017|sengoku|Sengoku|SNK|1991
+018|burningf|Burning Fight|SNK|1991
+019|lbowling|League Bowling|SNK|1990
+020|gpilots|Ghost Pilots|SNK|1991
+021|joyjoy|Puzzled|SNK|1990
+022|bjourney|Blue’s Journey|Alpha Denshi|1990
+023|quizdais|Quiz Daisousa Sen - The Last Count Down|SNK|1991
+024|lresort|Last Resort|SNK|1992
+025|eightman|Eight Man|Pallas|1991
+027|minasan|Minasanno Okagesamadesu! Daisugorokutaikai|Monolith|1990
+029|legendos|Legend of Success Joe|SNK|1991
+030|2020bb|2020 Super Baseball|SNK / Pallas|1991
+031|socbrawl|Soccer Brawl|SNK|1991
+032|roboarmy|Robo Army|SNK|1991
+033|fatfury1|Fatal Fury - King of Fighters|SNK|1991
+034|fbfrenzy|Football Frenzy|SNK|1992
+036|bakatono|Bakatonosama Mahjong Manyuuki|Monolith|1991
+037|crsword|Crossed Swords|Alpha Denshi|1991
+038|trally|Thrash Rally|Alpha Denshi|1991
+039|kotm2|King of the Monsters 2 - The Next Thing|SNK|1992
+040|sengoku2|Sengoku 2|SNK|1993
+041|bstars2|Baseball Stars 2|SNK|1992
+042|quizdai2|Quiz Meitantei Neo & Geo|SNK|1992
+043|3countb|3 Count Bout|SNK|1993
+044|aof|Art of Fighting|SNK|1992
+045|samsho|Samurai Shodown|SNK|1993
+046|tophuntr|Top Hunter|SNK|1994
+047|fatfury2|Fatal Fury 2|SNK|1992
+048|janshin|Jyanshin Densetsu - Quest of Jongmaster|Aicom|1994
+049|androdun|Andro Dunos|Visco|1992
+050|ncommand|Ninja Commando|Alpha Denshi|1992
+051|viewpoin|Viewpoint|Sammy / Aicom|1992
+052|ssideki|Super Sidekicks|SNK|1992
+053|wh1|World Heroes|Alpha Denshi|1992
+055|kof94|The King of Fighters ’94|SNK|1994
+056|aof2|Art of Fighting 2|SNK|1994
+057|wh2|World Heroes 2|ADK|1993
+058|fatfursp|Fatal Fury Special|SNK|1993
+059|savagere|Savage Reign|SNK|1995
+060|fightfev|Fight Fever|Viccom|1994
+061|ssideki2|Super Sidekicks 2 - The World Championship|SNK|1994
+062|spinmast|Spin Master|Data East|1993
+063|samsho2|Samurai Shodown II|SNK|1994
+064|wh2j|World Heroes 2 Jet|ADK / SNK|1994
+065|wjammers|Windjammers|Data East|1994
+066|karnovr|Karnov’s Revenge|Data East|1994
+067|gururin|Gururin|Face|1994
+068|pspikes2|Power Spikes II|Video System|1994
+069|fatfury3|Fatal Fury 3 - Road to the Final Victory|SNK|1995
+070|zupapa|Zupapa!|Face|2001
+073|panicbom|BomberMan : Panic Bomber|Eighting / Hudson|1994
+074|aodk|Aggressors of Dark Kombat|ADK / SNK|1994
+075|sonicwi2|Aero Fighters 2|Video System|1994
+076|zedblade|Zed Blade|NMK|1994
+078|galaxyfg|Galaxy Fight - Universal Warriors|Sunsoft|1995
+079|strhoop|Street Hoop|Data East|1994
+080|quizkof|Quiz King of Fighters|Saurus|1995
+081|ssideki3|Super Sidekicks 3 - The Next Glory|SNK|1995
+082|doubledr|Double Dragon|Technos Japan|1995
+083|pbobblen|Bust-A-Move|Taito|1994
+084|kof95|The King of Fighters ’95|SNK|1995
+086|tws96|Tecmo World Soccer ’96|Tecmo|1996
+087|samsho3|Samurai Shodown III|SNK|1995
+088|stakwin|Stakes Winner|Saurus|1995
+089|pulstar|Pulstar|Aicom|1995
+090|whp|World Heroes Perfect|ADK / SNK|1995
+092|kabukikl|Far East of Eden - Kabuki Klash|Hudson|1995
+093|neobombe|Neo Bomberman|Hudson|1997
+094|gowcaizr|Voltage Fighter - Gowcaizer|Technos Japan|1995
+095|rbff1|Real Bout Fatal Fury|SNK|1995
+096|aof3|Art of Fighting 3 - The Path of the Warrior|SNK|1996
+097|sonicwi3|Aero Fighters 3|Video System|1995
+200|turfmast|Neo Turf Masters|Nazca|1996
+201|mslug|Metal Slug - Super Vehicle-001|Nazca|1996
+202|puzzledp|Puzzle De Pon!|Taito|1995
+203|mosyougi|Syougi No Tatsujin - Master of Syougi|ADK / SNK|1995
+206|marukodq|Chibi Marukochan Deluxe Quiz|Takara|1995
+207|neomrdo|Neo Mr. Do!|Visco|1996
+208|sdodgeb|Super Dodge Ball|Technos Japan|1996
+209|goalx3|Goal! Goal! Goal!|Visco|1995
+212|overtop|Over Top|ADK|1996
+213|neodrift|Neo Drift Out - New Technology|Visco|1996
+214|kof96|The King of Fighters ’96|SNK|1996
+215|ssideki4|The Ultimate 11 - The SNK Football Championship|SNK|1996
+216|kizuna|Kizuna Encounter - Super Tag Battle|SNK|1996
+217|ninjamas|Ninja Master’s|ADK|1996
+218|ragnagrd|Ragnagard|Saurus|1996
+219|pgoal|Pleasure Goal|Saurus|1996
+221|magdrop2|Magical Drop II|Data East|1996
+222|samsho4|Samurai Shodown IV - Amakusa’s Revenge|SNK|1996
+223|rbffspec|Real Bout Fatal Fury Special|SNK|1996
+224|twinspri|Twinkle Star Sprites|ADK / SNK|1996
+225|wakuwak7|Waku Waku 7|Sunsoft|1996
+227|stakwin2|Stakes Winner 2|Saurus|1996
+228|ghostlop|Ghostlop (prototype)|Data East|1996
+230|breakers|Breakers|Visco|1996
+231|miexchng|Money Puzzle Exchanger|Face|1997
+232|kof97|The King of Fighters ’97|SNK|1997
+233|magdrop3|Magical Drop III|Data East|1997
+234|lastblad|The Last Blade|SNK|1997
+235|puzzldpr|Puzzle De Pon! R!|Taito|1997
+237|popbounc|Pop ’n Bounce|Video System|1997
+238|shocktro|Shock Troopers|Saurus|1997
+239|blazstar|Blazing Star|Yumekobo|1998
+240|rbff2|Real Bout Fatal Fury 2 - The Newcomers|SNK|1998
+241|mslug2|Metal Slug 2 - Super Vehicle-001|SNK|1998
+242|kof98|The King of Fighters ’98 - The Slugfest|SNK|1998
+243|lastbld2|The Last Blade 2|SNK|1998
+244|neocup98|Neo-Geo Cup ’98 - The Road to the Victory|SNK|1998
+245|breakrev|Breakers Revenge|Visco|1998
+246|shocktr2|Shock Troopers - 2nd Squad|Saurus|1998
+247|flipshot|Battle Flip Shot|Visco|1998
+248|pbobbl2n|Bust-A-Move Again|Taito|1999
+249|ctomaday|Captain Tomaday|Visco|1999
+250|mslugx|Metal Slug X - Super Vehicle-001|SNK|1999
+251|kof99|The King of Fighters ’99 - Millennium Battle|SNK|1999
+252|ganryu|Ganryu|Visco|1999
+253|garou|Garou - Mark of the Wolves|SNK|1999
+254|s1945p|Strikers 1945 Plus|Psikyo|1999
+255|preisle2|Prehistoric Isle 2|Yumekobo|1999
+256|mslug3|Metal Slug 3|SNK|2000
+257|kof2000|The King of Fighters 2000|SNK|2000
+259|bangbead|Bang Bead|Visco|2000
+260|nitd|Nightmare in the Dark|Eleven / Gavaking|2000
+261|sengoku3|Sengoku 3|Noise Factory|2001
+262|kof2001|The King of Fighters 2001|Eolith / SNK|2001
+263|mslug4|Metal Slug 4|Mega|2002
+264|rotd|Rage of the Dragons|Evoga|2002
+265|kof2002|The King of Fighters 2002|Eolith|2002
+266|matrim|Matrimelee|Noise Factory / Atlus|2002
+267|pnyaa|Pochi and Nyaa|Aiky|2003
+268|mslug5|Metal Slug 5|SNK Playmore|2003
+269|svc|SNK vs. Capcom - SVC Chaos|SNK Playmore|2003
+270|samsho5|Samurai Shodown V|Yuki Enterprise|2003
+271|kof2003|The King of Fighters 2003|SNK Playmore|2003
+272|samsh5sp|Samurai Shodown V Special|Yuki Enterprise|2004
