@@ -43,13 +43,13 @@ DEV=1 scripts/build-app.sh      # while working on it: quicker
 
 A ZIP is a set as MAME names them. Files are recognised by their names (`201-p1.p1`, `201-c1.c1` and so on), in whatever order, and a game's title by its set's name or by the number in its program. So a game MacNeo hasn't heard of still runs, if it's put together the ordinary way. If ROMs are missing, or it's a set that only has what's different from another, it says so.
 
-The last games were encrypted. MacNeo knows them when it sees them, and doesn't undo it: as ZIPs, those with CMC42, CMC50 or PCM2 chips, or a program that NEO-SMA or NEO-PVC jumbled, are turned down with a message. As `.neo` files, which are already decrypted, they should work, as NEO-SMA's and NEO-PVC's ways of switching banks are there; none has been tried.
+The last games were encrypted. MacNeo knows them when it sees them, and doesn't undo it: as ZIPs, those with CMC42, CMC50 or PCM2 chips, or a program that NEO-SMA or NEO-PVC jumbled, are turned down with a message. As `.neo` files, which are already decrypted, they should work, as NEO-SMA's and NEO-PVC's ways of switching banks are there.
 
 ### The BIOS
 
 MacNeo's own is in `resources/system`: 68000 and Z80 source, and a font, assembled by the core. It starts games, takes coins, runs the clock, the cards and the messages, and keeps each game's settings and scores, from what's been published about SNK's. It has no menus: no way to look at a memory card's files, and the arcade's own settings screens aren't there.
 
-If you have the machine, you can add its BIOS in Settings ▸ Machine: a 128K file, or a ZIP with several. They're recognised by their CRC-32, or by how they start. `sfix.sfix` and `sm1.sm1` are used if they're there. The command line and `macneo-mcp` have `--bios FILE`. Save states only load with the BIOS they were made with. **SNK's BIOSes haven't been tested**, as we haven't one to test with.
+If you have the machine, you can add its BIOS in Settings ▸ Machine: a 128K file, or a ZIP with several. They're recognised by their CRC-32, or by how they start. `sfix.sfix` and `sm1.sm1` are used if they're there. The command line and `macneo-mcp` have `--bios FILE`. Save states only load with the BIOS they were made with.
 
 ## The debugger (⌘D)
 
@@ -103,8 +103,6 @@ Tests/scripts/wasm.mjs WEBSITE                 # the WebAssembly build (after sc
 - **The rest of the hardware**: 21 tests of our own, written from the NeoGeo Development Wiki: sprites, shrinking, 96 to a line, animation, the fix layer, video memory, palettes, the interrupts, the watchdog, banks, what's locked, the Z80's windows, SSG and both sorts of samples. There's no free suite for these that we know of, and a test of our own can only show it does what we understood.
 - **The BIOS**: 12 tests, with small games that say what they were asked for.
 - **Homebrew**: Refrain, made with ngdevkit, gets through its titles to its instructions, at home and in an arcade.
-
-No commercial games have been tried yet, and neither the picture nor the sound has been compared with a real machine's.
 
 ## What it doesn't do yet
 
