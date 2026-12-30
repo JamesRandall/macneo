@@ -119,3 +119,11 @@ Tests/scripts/wasm.mjs WEBSITE                 # the WebAssembly build (after sc
 To the authors of [SingleStepTests](https://github.com/SingleStepTests), of ZEXALL, and of [Nuked OPN2](https://github.com/nukeykt/Nuked-OPN2), which the FM sound was checked against; to everyone who wrote the [NeoGeo Development Wiki](https://wiki.neogeodev.org), whose list of games is in here too; to MAME, for the order of NEO-SMA's and NEO-PVC's bits; and to [ngdevkit](https://github.com/dciabrin/ngdevkit), whose homebrew was the first to run. Licences are in `Licences/`.
 
 MacNeo is free under the GPL, version 3 or later. Neo Geo is a trademark of SNK, which has nothing to do with this.
+
+## Licensing
+
+This project is publicly distributed under the GNU General Public License, version 3 or later.
+
+James Randall, as copyright holder, retains the right to distribute and license his original code under alternative terms, including incorporation into proprietary commercial products published under the Playable Things brand.
+
+Third-party components remain subject to their respective licences. This statement does not alter the rights granted to recipients under the GNU General Public License.
