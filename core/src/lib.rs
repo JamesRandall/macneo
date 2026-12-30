@@ -20,6 +20,7 @@ pub mod inspect;
 pub mod isa;
 pub mod lspc;
 pub mod names;
+pub mod opn;
 pub mod pads;
 pub mod png;
 pub mod rewind;

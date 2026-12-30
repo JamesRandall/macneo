@@ -1,5 +1,10 @@
 <!-- Each release's notes: Help > What's New, and Sparkle's update window. -->
 
+## Next
+
+- **New FM sound code**, written afresh. It should sound just the same.
+- **Save states from MacNeo 0.1 don’t load in this version.** Games’ own saves aren’t affected.
+
 ## 0.1 — December 2026
 
 The first MacNeo.

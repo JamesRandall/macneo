@@ -46,7 +46,7 @@ pub struct Console {
     pub barked: u64,
 }
 
-const MAGIC: &[u8; 8] = b"MACNEO\x00\x01";
+const MAGIC: &[u8; 8] = b"MACNEO\x00\x02";
 
 impl Console {
     pub fn new(cart: Arc<Cart>, system: Arc<System>, time: u64) -> Result<Console, String> {
