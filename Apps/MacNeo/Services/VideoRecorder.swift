@@ -13,15 +13,17 @@ final class VideoRecorder: @unchecked Sendable {
     private var written: Int64 = 0
     private var pending: [Int16] = []
     private let lock = NSLock()
-    static let size = (width: 960, height: 720)
+    private let size: (width: Int, height: Int)
     private let hz: Double
 
-    init(url: URL, hz: Double) throws {
+    /// `shape` is the picture's width over its height.
+    init(url: URL, hz: Double, shape: Double) throws {
         self.url = url
         self.hz = hz
+        size = (Int((720 * shape / 2).rounded()) * 2, 720)
         try? FileManager.default.removeItem(at: url)
         writer = try AVAssetWriter(outputURL: url, fileType: .mp4)
-        let (w, h) = Self.size
+        let (w, h) = size
         video = AVAssetWriterInput(mediaType: .video, outputSettings: [
             AVVideoCodecKey: AVVideoCodecType.h264, AVVideoWidthKey: w, AVVideoHeightKey: h,
             AVVideoCompressionPropertiesKey: [AVVideoAverageBitRateKey: 8_000_000],
@@ -51,7 +53,7 @@ final class VideoRecorder: @unchecked Sendable {
         CVPixelBufferPoolCreatePixelBuffer(nil, pool, &b)
         guard let b else { return }
         CVPixelBufferLockBaseAddress(b, [])
-        let (w, h) = Self.size
+        let (w, h) = size
         if let c = CGContext(data: CVPixelBufferGetBaseAddress(b), width: w, height: h, bitsPerComponent: 8, bytesPerRow: CVPixelBufferGetBytesPerRow(b),
                              space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.noneSkipFirst.rawValue | CGBitmapInfo.byteOrder32Little.rawValue) {
             c.interpolationQuality = .none

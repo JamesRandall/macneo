@@ -1,7 +1,7 @@
 import Foundation
 import NeoAgent
 import NeoKit
-import SwiftUI
+import Observation
 
 /// What agents have done here.
 @MainActor @Observable

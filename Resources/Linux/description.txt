@@ -1,0 +1,5 @@
+Description: Neo Geo emulator
+ MacNeo emulates the Neo Geo, at home (AES) or in an arcade (MVS), with a
+ free BIOS of its own. It has a game library, save states and rewind, memory
+ cards, a debugger that steps backwards, windows that look inside the
+ hardware, and an MCP server for AI agents (macneo-mcp).

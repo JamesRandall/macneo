@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=MacNeo
+GenericName=Neo Geo Emulator
+Comment=The Neo Geo, at home or in an arcade: games, a library and a debugger
+Exec=@EXEC@ %U
+Icon=com.accidentalfish.MacNeo
+Terminal=false
+StartupNotify=true
+Categories=Game;Emulator;
+Keywords=Neo Geo;AES;MVS;SNK;Arcade;Emulator;68000;Console;
+MimeType=application/x-neo-geo-rom;application/x-macneo-state;text/x-68000-source;

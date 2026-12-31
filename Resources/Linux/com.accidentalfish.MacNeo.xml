@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The files MacNeo opens, for the desktop's file manager. (It has the Neo Geo Pocket's type, but not this. A ZIP or an .asm could be anything's.) -->
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-neo-geo-rom">
+    <comment>Neo Geo cartridge</comment>
+    <generic-icon name="application-x-executable"/>
+    <glob pattern="*.neo"/>
+  </mime-type>
+  <mime-type type="text/x-68000-source">
+    <comment>68000 source</comment>
+    <sub-class-of type="text/plain"/>
+    <glob pattern="*.68k"/>
+    <glob pattern="*.x68"/>
+  </mime-type>
+  <mime-type type="application/x-macneo-state">
+    <comment>MacNeo save state</comment>
+    <generic-icon name="application-x-generic"/>
+    <glob pattern="*.macneostate"/>
+  </mime-type>
+</mime-info>
