@@ -36,6 +36,7 @@ enum SettingsWindow {
         return PreferencesPage {
             PreferencesGroup {
                 ComboRow("When \(App.name) opens, show", items: all.map(\.title), selected: all.firstIndex(of: LaunchScreen.preference) ?? 0) { AppSettings.store.set(all[$0].rawValue, forKey: LaunchScreen.key) }
+                Updates.row()
             }
             PreferencesGroup(title: "Running") {
                 toggle("Rewind", "Keeps the last minute, to go back to and for the debugger’s backwards steps.", \.rewindEnabled) { m.optionsChanged() }
